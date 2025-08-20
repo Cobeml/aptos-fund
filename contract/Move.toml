@@ -1,0 +1,14 @@
+[package]
+name = "fundsmart"
+version = "1.0.0"
+
+[addresses]
+fundsmart = "_"
+
+[dev-addresses]
+fundsmart = "0x123"
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
